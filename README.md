@@ -1,8 +1,6 @@
 # Vehicle Recognition and Statistics System Based on YOLOv8 and OpenCV
 
-基于 YOLOv8 与 OpenCV 的车辆识别与统计系统
-
-**中文** | [English](README-EN.md)
+**English** | [中文](README-CH.md)
 
 ## Overview
 
