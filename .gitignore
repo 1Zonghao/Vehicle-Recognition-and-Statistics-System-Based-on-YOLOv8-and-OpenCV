@@ -1,0 +1,27 @@
+# Model files (too large for GitHub, download separately)
+yolov8n.pt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+.agents/
+skills-lock.json
+
+# Office file artifacts
+[Content_Types].xml
+_rels/
+docProps/
+word/
+*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
