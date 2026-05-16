@@ -2,6 +2,8 @@
 
 基于 YOLOv8 与 OpenCV 的车辆识别与统计系统
 
+**中文** | [English](README-EN.md)
+
 ## Overview
 
 A hybrid vehicle detection and classification system that combines **YOLOv8 deep learning** for vehicle localization with **OpenCV image processing** for license plate color recognition and body color classification. Designed for the *Machine Vision and Digital Image Processing* course project.
